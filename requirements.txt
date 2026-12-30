@@ -1,0 +1,8 @@
+pandas
+sentence-transformers
+google-genai
+chromadb
+streamlit
+requests
+matplotlib
+pydeck
